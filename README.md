@@ -43,7 +43,7 @@ Supply Chain View
 
 🌐 Live Dashboard
 
-🔗 Power BI Service: (https://app.powerbi.com/view?r=eyJrIjoiOThmMDhkNmUtMzNjNC00MjJmLThjNmQtZDNkMmM1YzAwOTNkIiwidCI6ImM2ZTU0OWIzLTVmNDUtNDAzMi1hYWU5LWQ0MjQ0ZGM1YjJjNCJ9&embedImagePlaceholder=true)
+🔗 Power BI Service: https://app.powerbi.com/view?r=eyJrIjoiOThmMDhkNmUtMzNjNC00MjJmLThjNmQtZDNkMmM1YzAwOTNkIiwidCI6ImM2ZTU0OWIzLTVmNDUtNDAzMi1hYWU5LWQ0MjQ0ZGM1YjJjNCJ9&embedImagePlaceholder=true
 
 🛠 Tech Stack
 💾 MySQL
